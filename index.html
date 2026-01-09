@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="stylesheet" href="style.css" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pizza Order Form [Viernes, Freddie Lord C.]</title>
+</head>
+
+<body>
+    <h1>Pizza Order Form</h1>
+
+    <form action="/submit-order" method="post">
+        <label for="firstName">First Name:</label>
+        <input type="text" id="firstName" name="firstName" required />
+        <br /><br />
+
+        <label for="lastName">Last Name:</label>
+        <input type="text" id="lastName" name="lastName" required />
+        <br /><br />
+
+        <label for="email">Email Address:</label>
+        <input type="email" id="email" name="email" required />
+        <br /><br />
+
+        <label for="phone">Contact Number:</label>
+        <input type="tel" id="phone" name="phone" required />
+        <br /><br />
+
+        <label for="deliveryDate">Preferred Delivery Date:</label>
+        <input type="date" id="deliveryDate" name="deliveryDate" required />
+        <br /><br />
+
+        <label>Pizza Size:</label><br />
+        <input type="radio" id="small" name="size" value="Small" />
+        <label for="small">Small</label><br />
+        <input type="radio" id="medium" name="size" value="Medium" />
+        <label for="medium">Medium</label><br />
+        <input type="radio" id="large" name="size" value="Large" />
+        <label for="large">Large</label>
+        <br /><br />
+
+        <label>Flavor:</label><br />
+        <input type="checkbox" id="hawaiian" name="flavor" value="Hawaiian (PHP 150.00)" />
+        <label for="hawaiian">Hawaiian (PHP 150.00)</label><br />
+        <input type="checkbox" id="pepperoni" name="flavor" value="Pepperoni (PHP 140.00)" />
+        <label for="pepperoni">Pepperoni (PHP 140.00)</label><br />
+        <input type="checkbox" id="veggie" name="flavor" value="Veggie (PHP 130.00)" />
+        <label for="veggie">Veggie (PHP 130.00)</label>
+        <br /><br />
+
+        <label for="cardNumber">Credit Card Number:</label>
+        <input type="text" id="cardNumber" name="cardNumber" placeholder="1234-5678-9012-3456" />
+        <br /><br />
+
+        <label for="pin">PIN:</label>
+        <input type="password" id="pin" name="pin" maxlength="4" />
+        <br /><br />
+
+        <label for="notes">Additional Notes:</label><br />
+        <textarea id="notes" name="notes" rows="4" cols="50"></textarea>
+        <br /><br />
+
+        <button type="submit">Submit Order</button>
+    </form>
+</body>
+
+</html>
